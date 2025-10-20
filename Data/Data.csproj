@@ -1,0 +1,42 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Migrations\DbUp\001_Create_Household.sql" />
+    <None Remove="Migrations\DbUp\002_Create_User.sql" />
+    <None Remove="Migrations\DbUp\003_Create_Swipe.sql" />
+    <None Remove="Migrations\DbUp\004_Create_MatchFavorite.sql" />
+    <None Remove="Migrations\DbUp\005_Create_MealPlan.sql" />
+    <None Remove="Migrations\DbUp\006_Create_MealPlanItem.sql" />
+    <None Remove="Migrations\DbUp\007_Seed_Demo.sql" />
+    <None Remove="Migrations\DbUp\008_Create_Favorite.sql" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Migrations\DbUp\001_Create_Household.sql" />
+    <EmbeddedResource Include="Migrations\DbUp\002_Create_User.sql" />
+    <EmbeddedResource Include="Migrations\DbUp\003_Create_Swipe.sql" />
+    <EmbeddedResource Include="Migrations\DbUp\004_Create_MatchFavorite.sql" />
+    <EmbeddedResource Include="Migrations\DbUp\005_Create_MealPlan.sql" />
+    <EmbeddedResource Include="Migrations\DbUp\006_Create_MealPlanItem.sql" />
+    <EmbeddedResource Include="Migrations\DbUp\007_Seed_Demo.sql" />
+    <EmbeddedResource Include="Migrations\DbUp\008_Create_Favorite.sql" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Data\NewFolder\" />
+    <Folder Include="Repositories\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="DbUp" Version="5.0.41" />
+    <PackageReference Include="Microsoft.Extensions.Configuration" Version="9.0.9" />
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="9.0.9" />
+  </ItemGroup>
+
+</Project>

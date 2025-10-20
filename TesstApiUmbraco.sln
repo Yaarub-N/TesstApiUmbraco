@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TesstApiUmbraco", "TesstApiUmbraco\TesstApiUmbraco.csproj", "{904BD6CD-AEE4-40F8-8BAE-7C374AFEA3EB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Data", "Data\Data.csproj", "{9EE2A39D-5A33-4C68-98F9-E28EC4E4FD2E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Domain", "Domain\Domain.csproj", "{31A331B3-8D62-4C98-BE1F-EDA40CD1B76C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{904BD6CD-AEE4-40F8-8BAE-7C374AFEA3EB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{904BD6CD-AEE4-40F8-8BAE-7C374AFEA3EB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{904BD6CD-AEE4-40F8-8BAE-7C374AFEA3EB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{904BD6CD-AEE4-40F8-8BAE-7C374AFEA3EB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9EE2A39D-5A33-4C68-98F9-E28EC4E4FD2E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9EE2A39D-5A33-4C68-98F9-E28EC4E4FD2E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9EE2A39D-5A33-4C68-98F9-E28EC4E4FD2E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9EE2A39D-5A33-4C68-98F9-E28EC4E4FD2E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{31A331B3-8D62-4C98-BE1F-EDA40CD1B76C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{31A331B3-8D62-4C98-BE1F-EDA40CD1B76C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{31A331B3-8D62-4C98-BE1F-EDA40CD1B76C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{31A331B3-8D62-4C98-BE1F-EDA40CD1B76C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {34D5815F-6F92-4F85-A8DF-29402C97563E}
+	EndGlobalSection
+EndGlobal

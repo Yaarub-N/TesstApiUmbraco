@@ -1,0 +1,12 @@
+﻿IF OBJECT_ID('dbo.Household', 'U') IS NULL
+BEGIN
+  CREATE TABLE dbo.Household
+  (
+    Id UNIQUEIDENTIFIER NOT NULL
+      CONSTRAINT PK_Household PRIMARY KEY,
+    InviteCode VARCHAR(12) NOT NULL
+      CONSTRAINT UQ_Household_InviteCode UNIQUE,
+    CreatedAt DATETIME2 NOT NULL
+      CONSTRAINT DF_Household_CreatedAt DEFAULT (SYSUTCDATETIME())
+  );
+END
